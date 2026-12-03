@@ -24,7 +24,7 @@ anyhow = "1"
 clap = { version = "4", features = ["derive"] }
 directories = "5"
 include_dir = "0.7"
-ratatui = "0.29"
+ratatui = "0.30"
 crossterm = "0.28"
 insta = "1"
 proptest = "1"
